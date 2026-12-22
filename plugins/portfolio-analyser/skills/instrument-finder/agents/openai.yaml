@@ -1,4 +1,4 @@
 interface:
   display_name: "Instrumentensuche"
-  short_description: "Finanzprodukte mit begründetem Recherchepotenzial finden"
-  default_prompt: "Nutze $instrument-finder, um potenziell unterbewertete Aktien zu finden."
+  short_description: "Anlageideen entlang von Lieferketten und Engpässen prüfen"
+  default_prompt: "Nutze $instrument-finder, um unabhängig von meinem Depot Chancen entlang einer Lieferkette zu finden. Was ist eingepreist und was passiert bei einem Einbruch?"

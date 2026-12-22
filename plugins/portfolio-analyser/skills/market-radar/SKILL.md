@@ -1,9 +1,11 @@
 ---
 name: market-radar
-description: Explain material market and sector developments, what has changed since the previous radar and which markets may be affected. Use for a market overview.
+description: Discover emerging trends across markets, sector bottlenecks, overheating and crash risks. Explain material changes since the previous radar and which markets may be affected, without a portfolio.
 ---
 
 # Market radar
+
+For emerging trends, bottlenecks or crash scenarios use [trend research](../../references/research/trend-research.md). Start from current public evidence even when no theme is named. Look for an unexpected development outside the leading narrative. Test both sustained growth and a reversal. Distinguish observed demand from financial fragility. For a standalone scan use `analyze_market_trends` with comparable observations when available. Describe the search coverage, the strongest contrary observation and the next measurable warning. If the user also wants investment ideas, carry these findings into the instrument finder in the same request.
 
 Produce a German market overview using the host's available public sources. Cover developments with plausible effects across sectors or asset classes. Read the [radar methodology](../../references/research/market-radar.md), [source routing](../../references/research/connectors.md) and [evidence rules](../../references/research/evidence.md). Include dates, primary sources, uncertainties and the distinction between observed facts and inferred effects. Keep instrument selection in the [instrument finder](../instrument-finder/SKILL.md).
 

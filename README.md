@@ -1,5 +1,9 @@
 # Portfolio Analyser Plugin
 
+Start with `$instrument-finder` for investment ideas or `$market-radar` for emerging trends and reversal risks. Neither needs portfolio holdings. For example, ask “Welche Zulieferer könnten von neuen Rechenzentren profitieren und welche Annahmen würden bei einem Einbruch kippen?” The [trend research guide](plugins/portfolio-analyser/references/research/trend-research.md) covers upstream dependencies, evidence, pricing power, valuation and downside. Add portfolio fit only when requested.
+
+The host opens public sources. On a connected service advertising `analyze_market_trends`, the standalone agent can compare dated measurements and scenario inputs. Optional research history uses `list_trend_studies`, `get_trend_study` and an explicitly requested `save_trend_study`. Hosts without these capabilities can return a qualitative draft with evidence gaps. The five local calculators and V2 publication contract remain unchanged.
+
 The package supplies thirteen native Agent Skills. Each host discovers the name and description from its installed skill files and reads the selected SKILL.md and references on demand. The accompanying stdio MCP server runs five pure tools. `build_portfolio_snapshot` reconciles normalized import manifests and `portfolio_exposure` computes direct and indirect weights. The additional tools normalize supplied SEC companyfacts, screen explicit evidence and evaluate dated allocation proposals. None starts a model or executes trades.
 
 ## Local host installation
@@ -64,7 +68,7 @@ Invoke `$portfolio-import` with the portfolio documents (Claude Code: `/portfoli
 
 ## Research and data access
 
-Ask `$market-radar` for market developments or `$instrument-finder` for candidate ideas. The finder can use a supplied overview and also works without one. Supply an explicit instrument list for `$instrument-research`, dossiers for `$instrument-evaluation`, or holdings and instrument evidence for `$portfolio-risk-research`. Standalone skills return drafts; run-analysis alone loads app context and publishes.
+Ask `$market-radar` for market developments or `$instrument-finder` for candidate ideas. The finder can use a supplied overview and also works without one. Supply an explicit instrument list for `$instrument-research`, dossiers for `$instrument-evaluation`, or holdings and instrument evidence for `$portfolio-risk-research`. Standalone skills return drafts by default. Only run-analysis loads portfolio workflow context and publishes a complete strategy.
 
 The three old research skills are replaced. Existing reports remain archived. Public primary sources are the default. Native MCP providers can later be configured/authenticated in the host, with their tools and fallback rules maintained in one [connector reference](plugins/portfolio-analyser/references/research/connectors.md). No provider subscription, Python connection adapter or proxy is required.
 

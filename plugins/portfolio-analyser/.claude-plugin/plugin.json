@@ -1,7 +1,7 @@
 {
   "name": "portfolio-analyser",
-  "version": "0.15.0",
-  "description": "Coordinate dependent market, instrument, valuation and portfolio-risk research with atomic strategy publication.",
+  "version": "0.15.1",
+  "description": "Find investment opportunities across trends and supply chains, test downside scenarios and optionally analyze a portfolio.",
   "author": {
     "name": "Jasper Berkel",
     "url": "https://github.com/jasperberkel"
