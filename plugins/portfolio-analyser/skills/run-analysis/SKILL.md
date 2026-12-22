@@ -5,6 +5,8 @@ description: Run the complete Portfolio Analyser workflow by loading app context
 
 # Run Analysis
 
+For a request to find opportunities, investigate a supply chain or test a market reversal without a portfolio publication, use the [instrument finder](../instrument-finder/SKILL.md) or [market radar](../market-radar/SKILL.md) directly. Skip the portfolio preflight and publisher for that request.
+
 Own the full workflow and all Portfolio Analyser I/O. Invoking this skill, including the automatic handoff from portfolio-import after confirmed publication, authorizes publishing one complete analysis package unless the user requests a dry run or import only. Reuse the personal connection from full setup for publication and readback. Normal runs do not start a login. If an older grant lacks `portfolio:analyse`, gain explicit browser consent before publishing. Research and strategy workers only create drafts. Do not delegate app publication.
 
 ## Preflight and input

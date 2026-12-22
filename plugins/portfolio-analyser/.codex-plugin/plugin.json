@@ -1,7 +1,7 @@
 {
   "name": "portfolio-analyser",
-  "version": "0.15.0",
-  "description": "Coordinate dependent market, instrument, valuation and portfolio-risk research with atomic strategy publication.",
+  "version": "0.15.1",
+  "description": "Find investment opportunities across trends and supply chains, test downside scenarios and optionally analyze a portfolio.",
   "author": {
     "name": "Jasper Berkel",
     "url": "https://github.com/jasperberkel"
@@ -17,8 +17,8 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Portfolio Analyser",
-    "shortDescription": "Research, Bewertung und Portfoliostrategie",
-    "longDescription": "Run dependent research tasks, maintain a long-term strategy and publish a complete analysis package atomically.",
+    "shortDescription": "Anlageideen, Trendanalyse und optionale Depotprüfung",
+    "longDescription": "Find investment opportunities across trends and supply chains, test downside scenarios and optionally analyze a portfolio.",
     "developerName": "Jasper Berkel",
     "category": "Productivity",
     "capabilities": [
@@ -27,7 +27,7 @@
     ],
     "websiteURL": "https://github.com/jasperberkel/portfolio-analyser-plugin",
     "defaultPrompt": [
-      "Run a complete portfolio analysis with $run-analysis.",
+      "Find investment opportunities and test demand shocks with $instrument-finder.",
       "Import my portfolio documents into Portfolio Analyser.",
       "Set up a daily Portfolio Analyser analysis run."
     ]
