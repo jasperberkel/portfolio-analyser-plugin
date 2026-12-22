@@ -1,6 +1,6 @@
 {
   "name": "portfolio-analyser",
-  "version": "0.15.3",
+  "version": "0.15.5",
   "description": "Find investment opportunities across trends and supply chains, test downside scenarios and optionally analyze a portfolio.",
   "author": {
     "name": "Jasper Berkel",
