@@ -5,6 +5,8 @@ description: Suggest specific stocks, ETFs, bonds, ETCs or crypto with a plain-l
 
 # Instrument finder
 
+For a deep public search or comparison, the interactive host should prefer [managed research](../../references/managed-research.md) when enabled and approved. Use its reviewed result for the chat. The host can research public sources directly when the service is unavailable or the user wants a quick answer.
+
 For a standalone suggestion, follow [investment chat](../../references/investment-chat.md). Give the strongest supported idea first in a short message. Name the product, why it fits, how it might perform over a stated period and how serious the main loss risk is. Answer a follow-up about a search idea from the original evidence. A public search or a question about it needs no account, upload or published strategy.
 
 ## Research behind the answer

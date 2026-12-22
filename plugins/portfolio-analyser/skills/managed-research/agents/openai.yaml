@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vertiefte Anlagerecherche"
+  short_description: "Anlageideen prüfen und Recherchen wiederfinden"
+  default_prompt: "Nutze $managed-research und zeig mir, was bei meiner letzten Recherche gegen die beste Idee gesprochen hat."

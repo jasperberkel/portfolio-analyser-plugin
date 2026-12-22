@@ -4,9 +4,11 @@ Ask “Welchen ETF würdest du dir für die nächsten zehn Jahre ansehen und war
 
 Start with `$instrument-finder` for investment ideas or `$market-radar` for emerging trends and reversal risks. Neither needs portfolio holdings. For example, ask “Welche Zulieferer könnten von neuen Rechenzentren profitieren und welche Annahmen würden bei einem Einbruch kippen?” The [trend research guide](plugins/portfolio-analyser/references/research/trend-research.md) covers upstream dependencies, evidence, pricing power, valuation and downside. Holdings supplied for the question can help explain fit. Accessing a private portfolio requires a separate authorized request.
 
-The host opens public sources. On a connected service advertising `analyze_market_trends`, the standalone agent can compare dated measurements and scenario inputs. Optional research history uses `list_trend_studies`, `get_trend_study` and an explicitly requested `save_trend_study`. Hosts without these capabilities can return a qualitative draft with evidence gaps. The five local calculators and V2 publication contract remain unchanged.
+For an approved deep comparison, use `$managed-research` on a connected service advertising the [research tools](plugins/portfolio-analyser/references/managed-research.md). It can run a paid public search and a second check in the background. Keep portfolio data local and use the same saved evidence for follow-ups. A normal import, explanation or scheduled check starts no paid study.
 
-The package supplies thirteen native Agent Skills. Each host discovers the name and description from its installed skill files and reads the selected SKILL.md and references on demand. The accompanying stdio MCP server runs five pure tools. `build_portfolio_snapshot` reconciles normalized import manifests and `portfolio_exposure` computes direct and indirect weights. The additional tools normalize supplied SEC companyfacts, screen explicit evidence and evaluate dated allocation proposals. None starts a model or executes trades.
+For host-led research the host opens public sources. On a connected service advertising `analyze_market_trends`, the standalone agent can compare dated measurements and scenario inputs. Optional research history uses `list_trend_studies`, `get_trend_study` and an explicitly requested `save_trend_study`. Hosts without these capabilities can return a qualitative draft with evidence gaps. The five local calculators and V2 publication contract remain unchanged.
+
+The package supplies fourteen native Agent Skills. Each host discovers the name and description from its installed skill files and reads the selected SKILL.md and references on demand. The accompanying stdio MCP server runs five pure tools. `build_portfolio_snapshot` reconciles normalized import manifests and `portfolio_exposure` computes direct and indirect weights. The additional tools normalize supplied SEC companyfacts, screen explicit evidence and evaluate dated allocation proposals. None starts a model or executes trades.
 
 ## Local host installation
 
@@ -42,6 +44,7 @@ Register the installed `portfolio-advisory` executable as the client's stdio com
 
 ## Included skills
 
+- `managed-research` handles an explicitly approved public study, its progress, cancellation and evidence on supported services
 - `portfolio-advice` shows published suggestions and explains an earlier recommendation or alert using its original evidence
 - `earnings-analysis`: one-off and scheduled earnings previews, comparable actuals, revisions and dated scenarios
 - `earnings-monitor`: authenticated stock tracking, delivery modes and the persistent event workflow

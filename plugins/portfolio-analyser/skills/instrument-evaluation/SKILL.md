@@ -5,6 +5,8 @@ description: Evaluate supplied instrument dossiers for valuation, counterargumen
 
 # Bewertung und Thesenprüfung
 
+The interactive host can request a public countercase through [managed research](../../references/managed-research.md) for a separate, approved thesis review. During an assigned evaluation, verify supplied findings against your own evidence and cutoff without starting a paid job.
+
 Read [valuation](../../references/research/valuation.md). Evaluate every assigned instrument using the full upstream dossiers and prior theses. Give distinct health, valuation and thesis_change judgments. Recheck decisive sources or research targeted counterarguments when needed; do not ask another agent to do it. Preserve all supplied thesis IDs, evidence and uncertainty. Retain original dates for unchanged theses. No personal allocation or purchase/sale decision.
 
 ## Input and output

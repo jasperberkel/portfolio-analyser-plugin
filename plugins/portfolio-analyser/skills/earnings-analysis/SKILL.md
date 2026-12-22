@@ -5,6 +5,8 @@ description: Research earnings previews, actual results and revisions for a sing
 
 # Quartalszahlen
 
+For a separate in-depth public earnings question the host can use [managed research](../../references/managed-research.md). Preserve this skill's period and revision checks. Never start a paid study for a leased or scheduled check.
+
 Work only on the supplied issuer, fiscal period, phase and cutoff. Follow [earnings](../../references/research/earnings.md), [events](../../references/research/events.md), [data access](../../references/research/connectors.md) and [evidence](../../references/research/evidence.md). Receive any personal context from the caller. Return evidence and a draft. This skill never enrolls, watches, schedules, delivers, publishes a portfolio plan, or calls instrument-research.
 
 Reuse supplied compatible evidence per metric, source version, currency, basis, period and cutoff. Keep original publication and observation times. Investigate only missing or changed facts. If the entire matching version is available, use it without another source fetch.

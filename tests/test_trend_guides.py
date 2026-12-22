@@ -32,6 +32,22 @@ class TrendGuides(unittest.TestCase):
         for skill in ("instrument-research", "instrument-evaluation"):
             self.assertIn(ROOT / "skills" / skill / "SKILL.md", finder)
 
+    def test_managed_research_is_optional_and_reachable_from_interactive_skills(self):
+        import json
+        guide = ROOT / "references/managed-research.md"
+        for skill in ("managed-research", "instrument-finder", "instrument-research",
+                      "instrument-evaluation", "market-radar", "earnings-analysis",
+                      "portfolio-strategy", "run-analysis", "portfolio-advice"):
+            with self.subTest(skill=skill):
+                self.assertIn(guide, references(ROOT / "skills" / skill / "SKILL.md"))
+        for skill in ("portfolio-import", "instrument-monitor", "earnings-monitor"):
+            self.assertNotIn(guide, references(ROOT / "skills" / skill / "SKILL.md"))
+        self.assertNotIn("dependencies:", (ROOT / "skills/managed-research/agents/openai.yaml").read_text())
+        brief = json.loads(guide.read_text().split("```json")[1].split("```")[0])
+        self.assertEqual(set(brief), {"task", "subjects", "horizon_months", "assets", "perspective"})
+        self.assertEqual(brief["task"], "compare")
+        self.assertGreaterEqual(len(brief["subjects"]), 2)
+
     def test_chat_guidance_is_available_without_loading_a_personal_skill(self):
         guide = ROOT / "references/investment-chat.md"
         for skill in ("instrument-finder", "market-radar", "portfolio-advice",

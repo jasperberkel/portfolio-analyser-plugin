@@ -5,6 +5,8 @@ description: Review the durable investment plan against current holdings, the la
 
 # Portfolio Strategy
 
+A separately approved [public strategy comparison](../../references/managed-research.md) can inform the tradeoffs. Check assumptions against the applicable evidence cutoff. Keep private holdings, amounts and plan revisions local to the authorized workflow. No paid calls from a strategy worker.
+
 Maintain a long-term investment plan and draft a concise German report explaining what changed since the last successful review and what matters now. It is read directly on the dashboard. The full plan and histories are separate.
 
 ## Write for the portfolio reader

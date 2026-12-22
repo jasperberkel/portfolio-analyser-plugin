@@ -18,7 +18,7 @@ from install_package import stage
 TOOL = "portfolio__portfolio_exposure"
 NATIVE_SKILLS = {
     "earnings-analysis", "earnings-monitor", "instrument-evaluation", "instrument-finder",
-    "instrument-monitor", "instrument-research", "market-radar", "portfolio-advice",
+    "instrument-monitor", "instrument-research", "managed-research", "market-radar", "portfolio-advice",
     "portfolio-analyser-setup", "portfolio-import", "portfolio-risk-research",
     "portfolio-strategy", "run-analysis",
 }
