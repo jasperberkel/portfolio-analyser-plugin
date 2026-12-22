@@ -13,6 +13,8 @@ For a workflow task read only the supplied input.json and [V2 draft contract](..
 
 For a standalone request use explicitly supplied data and produce a draft only. If required instrument/dossier/portfolio inputs are missing, request those inputs; never fetch personal app context yourself. Do not fabricate workflow IDs or invoke a full run to satisfy a standalone request.
 
+For a standalone chat, start with the biggest relevant risk and what it could mean for the supplied holdings in a few everyday sentences. Keep the complete calculations for the report or a follow-up.
+
 ## Datenzugriff
 
 Before research read the shared [connector reference](../../references/research/connectors.md) and [evidence policy](../../references/research/evidence.md). Choose suitable tools available in this host. Public sources are the working default; optional native MCP access is configured separately. Missing decisive data remain explicit gaps, not invented facts.

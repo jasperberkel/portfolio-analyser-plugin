@@ -2,7 +2,7 @@
 
 Adapted from sector-overview, idea-generation and competitive-analysis; see ../anthropic-sources.md.
 
-Explore listed stocks, retail-accessible ETFs and ETCs, major crypto assets and commodities through accessible instruments. Seek ideas beyond current headlines using operating performance, balance sheets, competitive position or product economics. Respect the requested search universe.
+Explore listed stocks, retail-accessible ETFs, ETCs and bonds, major crypto assets and commodities through accessible instruments. Seek ideas beyond current headlines using operating performance, balance sheets, competitive position or product economics. Respect the requested search universe.
 
 Return at most eight identified, plausible candidates with a preliminary hypothesis, sourced rationale, risks and specific questions for instrument research. Follow the [event guidance](events.md) for dated catalysts. Check exact share class/fund identity and basic retail accessibility. Put unresolved identities in deferred; do not invent identifiers. Present each candidate as a hypothesis for subsequent research and evaluation. Zero candidates is a successful outcome.
 

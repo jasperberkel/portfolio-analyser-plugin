@@ -31,3 +31,23 @@ class TrendGuides(unittest.TestCase):
         finder = references(ROOT / "skills/instrument-finder/SKILL.md")
         for skill in ("instrument-research", "instrument-evaluation"):
             self.assertIn(ROOT / "skills" / skill / "SKILL.md", finder)
+
+    def test_chat_guidance_is_available_without_loading_a_personal_skill(self):
+        guide = ROOT / "references/investment-chat.md"
+        for skill in ("instrument-finder", "market-radar", "portfolio-advice",
+                      "portfolio-import", "portfolio-strategy", "run-analysis"):
+            with self.subTest(skill=skill):
+                self.assertIn(guide, references(ROOT / "skills" / skill / "SKILL.md"))
+        self.assertTrue(guide.is_file())
+        self.assertFalse(any("skills" in path.relative_to(ROOT).parts for path in references(guide)))
+
+    def test_first_message_examples_are_short_and_cover_outlook_and_loss_risk(self):
+        guide = (ROOT / "references/investment-chat.md").read_text()
+        examples = re.findall(r"^> (.+)$", guide, re.MULTILINE)
+        self.assertGreaterEqual(len(examples), 3)
+        for reply in examples:
+            with self.subTest(reply=reply):
+                self.assertLessEqual(len(reply.split()), 65)
+                self.assertRegex(reply, r"(?i)jahr|monat")
+                self.assertRegex(reply, r"(?i)risiko|verlust")
+                self.assertNotRegex(reply, r"[|=]|\b(?:DCF|EBITDA|KGV)\b")

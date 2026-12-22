@@ -1,6 +1,8 @@
 # Portfolio Analyser Plugin
 
-Start with `$instrument-finder` for investment ideas or `$market-radar` for emerging trends and reversal risks. Neither needs portfolio holdings. For example, ask “Welche Zulieferer könnten von neuen Rechenzentren profitieren und welche Annahmen würden bei einem Einbruch kippen?” The [trend research guide](plugins/portfolio-analyser/references/research/trend-research.md) covers upstream dependencies, evidence, pricing power, valuation and downside. Add portfolio fit only when requested.
+Ask “Welchen ETF würdest du dir für die nächsten zehn Jahre ansehen und warum?” The [chat guide](plugins/portfolio-analyser/references/investment-chat.md) shows short German replies with a concrete product, a reason, an outlook over time and the main risk. Ask “Warum ist das Risiko so hoch?” to explore the evidence behind that idea. Detailed comparisons are available on request.
+
+Start with `$instrument-finder` for investment ideas or `$market-radar` for emerging trends and reversal risks. Neither needs portfolio holdings. For example, ask “Welche Zulieferer könnten von neuen Rechenzentren profitieren und welche Annahmen würden bei einem Einbruch kippen?” The [trend research guide](plugins/portfolio-analyser/references/research/trend-research.md) covers upstream dependencies, evidence, pricing power, valuation and downside. Holdings supplied for the question can help explain fit. Accessing a private portfolio requires a separate authorized request.
 
 The host opens public sources. On a connected service advertising `analyze_market_trends`, the standalone agent can compare dated measurements and scenario inputs. Optional research history uses `list_trend_studies`, `get_trend_study` and an explicitly requested `save_trend_study`. Hosts without these capabilities can return a qualitative draft with evidence gaps. The five local calculators and V2 publication contract remain unchanged.
 
