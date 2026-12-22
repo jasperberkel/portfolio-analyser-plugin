@@ -145,6 +145,14 @@ Commit your changes, then run `git publish`. It targets the current branch’s u
 
 Plain `git push` uses the pre-push check and rejects a stale version. Run `git publish` for automatic preparation and publication. GitHub Actions independently checks version consistency on branch pushes and against the target of pull requests. Repository administrators can require the `version` check in branch protection for merges.
 
+### Package verification credentials
+
+The [verification workflow](.github/workflows/package-release.yml) uses a private GitHub App installed only on the backend repository. Grant it read and write access to Actions and the required read access to metadata. Leave webhooks and user authorization disabled.
+
+Restrict the `package-verification` Actions environment to the `main` branch. Set the environment variable `PACKAGE_VERIFICATION_APP_CLIENT_ID` and the environment secret `PACKAGE_VERIFICATION_APP_PRIVATE_KEY`. The pinned [GitHub action](https://github.com/actions/create-github-app-token) issues a fresh installation token for the selected repository on each run and revokes it at job completion. Keep the private key in the protected environment. To rotate it, verify dispatch with the replacement before revoking the old key.
+
+For a qualifying push, check that the receiving workflow tested the same public commit. A successful request alone confirms only that GitHub accepted the dispatch.
+
 ### Thomas installation and monitoring
 
 Build the wheel with `python3 -m pip wheel --no-deps . -w /tmp/trading-wheels`. In the Thomas checkout, set `THOMAS_CONNECTOR_PORT=8766` and `THOMAS_CONNECTOR_VOLUME=local-mcp-connectors` in the environment before running Compose or updating an existing local setup. Run `python3 infrastructure/always-on/update_package.py --wheel /path/to/the.whl`. The setup skill binds this package to the requester’s verified private conversation. Standalone clients continue to discover the native skills and MCP descriptors.
