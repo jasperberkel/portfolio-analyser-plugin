@@ -1,6 +1,8 @@
 # Finding opportunities along a supply chain
 
-A public study starts with a question and a fixed evidence cutoff. No holding, portfolio upload, prior report, watch or scheduled job is required. Use the host's public source access. Keep personal information out of searches. If the user also wants a portfolio fit, finish the independent comparison first. Use authorized holdings only for the separate check of overlap, concentration and sizing.
+A public study starts with a question and a fixed evidence cutoff. No holding, portfolio upload, prior report, watch or scheduled job is required. Use the host's public source access. Keep personal information out of searches. Finish the independent comparison before explaining fit with holdings supplied for this purpose. Access private holdings only for an authorized fit check. Keep personal allocation in portfolio strategy.
+
+These checks apply to the underlying study. Keep the scenarios, exclusions, evidence trail and calculations available for follow-up. In chat answer the question at the requested depth, with the main downside and direct supporting links.
 
 ## Discover a trend before choosing stocks
 
@@ -44,9 +46,9 @@ Only with adequate evidence supply `valuation` with the listing `currency`, posi
 
 Corroboration requires distinct indicator kinds, original producers and source hosts. Demand needs an activity or cancellation measure. Supply needs a physical measure. Multiple fragility warnings, conflicting demand, inferred links, weak capture, immaterial exposure, a quote older than seven days and a fully priced base case can all keep ideas off the shortlist. An unassessed risk is a gap. The service checks relationships and arithmetic. The agent must verify the disclosures, relevance and credibility of the assumptions.
 
-The shortlist keeps candidates whose base and stress returns are not both matched or beaten with at least one better by a peer in the study. A speculative upside alone cannot win. Recheck the strongest counterargument and sensitivity to smaller growth, margin or multiple assumptions before presenting any idea. Reject a thin or fragile advantage. Identify the most convincing opportunity, why it may be overlooked, what would disprove it and the next dated check. Show material exclusions and direct links. An empty result is valid.
+The shortlist keeps candidates whose base and stress returns are not both matched or beaten with at least one better by a peer in the study. A speculative upside alone cannot win. Recheck the strongest counterargument and sensitivity to smaller growth, margin or multiple assumptions before presenting any idea. Reject a thin or fragile advantage. Identify the most convincing opportunity, why it may be overlooked, what would disprove it and the next dated check. Record material exclusions and direct links in the study. An empty result is valid.
 
-Show how much deterioration would erase the apparent discount. The `stress_buffer_pct` is 100 × (base − price) / (base − stress). With a base of 120, a stress value of 70 and a price of 100, moving 40% of the way from base to stress wipes out the discount. A negative buffer means the price already exceeds base. Above 100%, even the supplied stress value exceeds the price. Challenge weak stress assumptions. This distance does not estimate crash probability.
+Calculate in the study how much deterioration would erase the apparent discount. The `stress_buffer_pct` is 100 × (base − price) / (base − stress). With a base of 120, a stress value of 70 and a price of 100, moving 40% of the way from base to stress wipes out the discount. A negative buffer means the price already exceeds base. Above 100%, even the supplied stress value exceeds the price. Challenge weak stress assumptions. This distance does not estimate crash probability.
 
 ## Optional research history
 

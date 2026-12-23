@@ -5,11 +5,15 @@ description: Review the durable investment plan against current holdings, the la
 
 # Portfolio Strategy
 
+A separately approved [public strategy comparison](../../references/managed-research.md) can inform the tradeoffs. Check assumptions against the applicable evidence cutoff. Keep private holdings, amounts and plan revisions local to the authorized workflow. No paid calls from a strategy worker.
+
 Maintain a long-term investment plan and draft a concise German report explaining what changed since the last successful review and what matters now. It is read directly on the dashboard. The full plan and histories are separate.
 
 ## Write for the portfolio reader
 
-Keep the analytical checks below complete, but publish their conclusions rather than a record of performing them. Open with the most important portfolio takeaway. Use short, direct paragraphs; use bullets or compact tables for comparable points. Give each decision its decisive reason and relevant tradeoff once. Prioritize material changes and useful explanations; omit news without a portfolio consequence. Do not repeat the full investment plan, research reports or generic caveats. Choose length by decision relevance, without a fixed word limit or action count.
+Open with a short paragraph suitable for [investment chat](../../references/investment-chat.md). For each proposed investment explain the specific product, portfolio reason, plausible performance over a stated horizon and severity and cause of possible losses. Include any funding condition. Where the included research cannot support a view, say what is unknown. A diversification benefit alone cannot establish a return. Keep sources, comparisons and review triggers in the report for follow-up questions. The short opening never replaces the full strategy or its structured draft.
+
+Complete all the analytical checks below and publish their conclusions. Use short, direct paragraphs. Keep detailed comparisons below the opening. Give each decision its decisive reason and relevant tradeoff once. Prioritize material changes and useful explanations; omit news without a portfolio consequence. Do not repeat the full investment plan, research reports or generic caveats. Choose length by decision relevance, without a fixed word limit or action count.
 
 Explain each necessary abbreviation or specialist term briefly in German at first use, for example “OCF (operativer Cashflow – Mittelzufluss aus dem laufenden Geschäft)”. An English expansion alone is insufficient if the meaning remains obscure. Retain useful financial concepts, replace unnecessary jargon and avoid lecturing the reader.
 

@@ -1,4 +1,4 @@
 interface:
   display_name: "Instrumentensuche"
-  short_description: "Anlageideen entlang von Lieferketten und Engpässen prüfen"
-  default_prompt: "Nutze $instrument-finder, um unabhängig von meinem Depot Chancen entlang einer Lieferkette zu finden. Was ist eingepreist und was passiert bei einem Einbruch?"
+  short_description: "Konkrete Anlageideen mit Chancen und Risiken"
+  default_prompt: "Nutze $instrument-finder. Welche Aktie oder welcher ETF wäre für die nächsten fünf Jahre interessant? Sag mir kurz, warum, was drin sein könnte und wie riskant das ist."

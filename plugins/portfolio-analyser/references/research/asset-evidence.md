@@ -10,6 +10,10 @@ Review recent revenue and earnings trajectory, margins or cash flow, liquidity a
 
 Review objective and index, assets and liquidity when available, costs, replication, tracking, concentration, country/sector/currency exposure, provider notices, and legal structure. An ETF is not “healthy” merely because its index rose. For ETCs, include collateral, issuer, counterparty, and limited-recourse risks.
 
+### Bonds
+
+Verify the specific issue, issuer, currency, minimum lot, maturity, coupon schedule, redemption and call terms, ranking, issuer credit and liquidity. Use a dated tradable price, accrued interest and costs. Distinguish payments if held to maturity from the price at an earlier sale. A coupon alone does not establish a buyer's prospective return.
+
 ### Crypto assets
 
 Review protocol development, security incidents, network or ecosystem evidence, regulation, custody, liquidity, token economics, and major upgrades. Do not apply corporate revenue metrics unless a relevant operating entity is being analyzed. Crypto conclusions usually warrant lower confidence.

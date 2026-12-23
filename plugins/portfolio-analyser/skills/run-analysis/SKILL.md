@@ -5,6 +5,8 @@ description: Run the complete Portfolio Analyser workflow by loading app context
 
 # Run Analysis
 
+For a separate interactive request, the host can use [managed research](../../references/managed-research.md) to compare public alternatives. Never start a paid study as part of this workflow. Verify any supplied evidence under the existing task contract.
+
 For a request to find opportunities, investigate a supply chain or test a market reversal without a portfolio publication, use the [instrument finder](../instrument-finder/SKILL.md) or [market radar](../market-radar/SKILL.md) directly. Skip the portfolio preflight and publisher for that request.
 
 Own the full workflow and all Portfolio Analyser I/O. Invoking this skill, including the automatic handoff from portfolio-import after confirmed publication, authorizes publishing one complete analysis package unless the user requests a dry run or import only. Reuse the personal connection from full setup for publication and readback. Normal runs do not start a login. If an older grant lacks `portfolio:analyse`, gain explicit browser consent before publishing. Research and strategy workers only create drafts. Do not delegate app publication.
@@ -35,4 +37,4 @@ Freeze publication.json using the helper only after a complete strategy result. 
 
 Save the returned receipt. Read the returned strategy_id, plan_version_id and research_ids through the existing MCP detail tools; verify full content and the exact included report associations. A concurrent winner can return a different run_id: report that winner accurately, never claim your uncommitted drafts were stored. Verification failure after a successful write is a read-back failure, not permission to publish again.
 
-After verification, use the published strategy as the source for the private chat, including on the scheduled run and after an import. Follow the [recommendation format](../portfolio-advice/SKILL.md#chat-answer). Put the most useful supported suggestion first. Keep receipts and technical IDs in the run record, available on request. If the context already has a successful run, a scheduled invocation stays quiet. On failure name the stage and retained draft location. Scheduling is handled by portfolio-analyser-setup.
+After verification, use the published strategy as the source for the private chat, including on the scheduled run and after an import. Use [investment chat](../../references/investment-chat.md) and the [saved advice checks](../portfolio-advice/SKILL.md#chat-answer) for new and reused results. Keep the outlook, horizon, main loss risk and any funding condition with the idea. Keep receipts and technical IDs in the run record, available on request. If the context already has a successful run, a scheduled invocation stays quiet. On failure name the stage and retained draft location. Scheduling is handled by portfolio-analyser-setup.

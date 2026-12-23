@@ -5,13 +5,17 @@ description: Show saved personal investment ideas and portfolio recommendations.
 
 # Portfolio advice
 
-Use the requesting user's personal portfolio connection. This is a read of the saved advice. A request for a fresh portfolio analysis uses [run-analysis](../run-analysis/SKILL.md).
+For a saved public study use the [managed research](../../references/managed-research.md) read tools. Explain the original evidence without a new paid request or a portfolio read.
 
-For current suggestions read `get_dashboard_briefing()`. It contains the published strategy, its plan, its original holdings and the reports actually used. Check `get_current_positions()` before presenting an amount or allocation as current. When the snapshot changed or a time-sensitive condition has expired, identify the suggestion as historical. Avoid carrying an old purchase, sale or amount into today's advice. If there is no saved strategy, say so and explain that a portfolio analysis can produce the first suggestion. A researched candidate becomes a proposed purchase only when the strategy selects and funds it.
+For an earlier standalone search idea, explain the original public research in the conversation without accessing a portfolio. For new general ideas use the [instrument finder](../instrument-finder/SKILL.md). For saved personal advice use the requesting user's personal portfolio connection in read-only mode. A request for a fresh portfolio analysis uses [run-analysis](../run-analysis/SKILL.md).
+
+For current saved portfolio suggestions read `get_dashboard_briefing()`. It contains the published strategy, its plan, its original holdings and the reports actually used. Check `get_current_positions()` before presenting a suggestion as current. When the snapshot changed or a time-sensitive condition has expired, identify the suggestion as historical. Avoid carrying an old purchase, sale or amount into today's advice. If there is no saved strategy, say so. If the user also asked for general ideas, use the finder without requiring an import. A researched candidate becomes a proposed purchase only when the strategy selects and funds it.
 
 ## Chat answer
 
-Lead with the most useful supported action and its decisive reason, in plain German. Include any condition needed to act safely, such as selling another position first or preserving a cash reserve. Mention a promising candidate as an idea to watch, with the observation that would make it worth revisiting. Add another idea only if it materially changes the user's choices. If keeping the portfolio as it is makes sense, say why. Keep the first answer to a short paragraph or a few brief bullets. Retain the full evidence and other considered candidates in the saved reports.
+Use [investment chat](../../references/investment-chat.md). Lead with the most useful supported action. For each investment name the product, decisive reason for this portfolio, outlook over a stated period and main loss risk with its severity. Preserve any condition such as selling first or keeping a cash reserve. Use only what the original strategy and included reports support. A missing outlook or risk assessment stays explicit. Never invent one for an older report.
+
+If the best decision is no change, explain why. Label a watch idea clearly and say what would make it worth revisiting. Retain the evidence and other candidates in the saved reports.
 
 ## A question about an earlier message
 
